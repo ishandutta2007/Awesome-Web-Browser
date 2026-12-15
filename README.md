@@ -84,6 +84,7 @@ The following open-source browser repositories and rendering engines are sorted 
 | **[Otter Browser](https://github.com/OtterBrowser/otter-browser)** 🦦 | [![GitHub_Stars](https://img.shields.io/github/stars/OtterBrowser/otter-browser?style=social&color=white)](https://github.com/OtterBrowser/otter-browser/stargazers) | Project recreating the classic UI and behavior of Opera 12.x using Qt5. | QtWebEngine |
 | **[DuckDuckGo iOS](https://github.com/duckduckgo/iOS)** 📱 | [![GitHub_Stars](https://img.shields.io/github/stars/duckduckgo/iOS?style=social&color=white)](https://github.com/duckduckgo/iOS/stargazers) | Official open-source iOS privacy browser app from DuckDuckGo. | WKWebView |
 | **[Dillo Browser](https://github.com/dillo-browser/dillo)** 🦕 | [![GitHub_Stars](https://img.shields.io/github/stars/dillo-browser/dillo?style=social&color=white)](https://github.com/dillo-browser/dillo/stargazers) | Ultra-lightweight graphical browser written in C/C++ focusing on speed and minimal RAM. | Dillo Engine |
+| **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)** | [![GitHub_Stars](https://img.shields.io/github/stars/yushui2022/Moltskin-Browser?style=social&color=white)](https://github.com/yushui2022/Moltskin-Browser/stargazers) | Desktop browser for testing multiple signed-in sessions with independent profiles, Playwright and local MCP tools. | Chromium |
 
 ---
 
